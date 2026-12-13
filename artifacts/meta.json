@@ -1,0 +1,50 @@
+{
+  "model_terbaik": "RF",
+  "metode resampling": "ClassWeight",
+  "threshold": 0.5248383804951068,
+  "kategori": {
+    "gender": [
+      "Female",
+      "Male",
+      "Other"
+    ],
+    "ever_married": [
+      "No",
+      "Yes"
+    ],
+    "work_type": [
+      "Govt_job",
+      "Never_worked",
+      "Private",
+      "Self-employed",
+      "children"
+    ],
+    "Residence_type": [
+      "Rural",
+      "Urban"
+    ],
+    "smoking_status": [
+      "Unknown",
+      "formerly smoked",
+      "never smoked",
+      "smokes"
+    ]
+  },
+  "rentang_num": {
+    "age": [
+      0.08,
+      82.0,
+      45.0
+    ],
+    "avg_glucose_level": [
+      55.12,
+      271.74,
+      91.88499999999999
+    ],
+    "bmi": [
+      10.3,
+      97.6,
+      28.1
+    ]
+  }
+}
